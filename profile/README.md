@@ -13,7 +13,7 @@ No signup. No KYC. No KYB. No account anyone can freeze.
 
 [![Website](https://img.shields.io/badge/website-payram.com-CAFF54?style=flat-square&labelColor=0E1225)](https://payram.com)
 [![Docs](https://img.shields.io/badge/docs-docs.payram.com-6A0DAD?style=flat-square&labelColor=0E1225)](https://docs.payram.com)
-[![MCP](https://img.shields.io/badge/MCP-mcp.payram.com-01E46F?style=flat-square&labelColor=0E1225)](https://mcp.payram.com)
+[![MCP](https://img.shields.io/badge/MCP-payram.com%2Fmcp-01E46F?style=flat-square&labelColor=0E1225)](https://payram.com/mcp)
 [![Deploy](https://img.shields.io/badge/deploy-10%20minutes-FF00FF?style=flat-square&labelColor=0E1225)](https://github.com/PayRam/payram-scripts)
 [![Follow on X](https://img.shields.io/badge/follow-@PayRamApp-000000?style=flat-square&logo=x)](https://x.com/PayRamApp)
 
@@ -77,10 +77,10 @@ Done — your customer is accepting crypto with full self-custody.
 
 PayRam ships a **Model Context Protocol (MCP) server** so AI assistants integrate payments for you.
 
-**Hosted:** `https://mcp.payram.com/mcp`
+**Hosted:** `https://payram.com/mcp`
 
 ```json
-{ "mcpServers": { "payram": { "url": "https://mcp.payram.com/mcp" } } }
+{ "mcpServers": { "payram": { "url": "https://payram.com/mcp" } } }
 ```
 
 Ask your assistant: *"Integrate PayRam payments into this Express app"* · *"Scaffold a PayRam checkout for my Next.js site"* · *"Generate PayRam webhook handlers in FastAPI."* The agent auto-discovers `create_payment`, `generate_invoice`, `get_balance`, `send_payment`, and more.
@@ -95,7 +95,7 @@ Ask your assistant: *"Integrate PayRam payments into this Express app"* · *"Sca
 |--------|-----------|-------|
 | **WooCommerce plugin** | Accept crypto on a WordPress store, wired to your own gateway | [payram.com/integrations/woocommerce](https://payram.com/integrations/woocommerce) |
 | **Direct REST API** | Create payments, payouts, webhooks from any stack | [docs.payram.com](https://docs.payram.com) |
-| **MCP / AI agents** | Agents discover and integrate PayRam on their own | [mcp.payram.com](https://mcp.payram.com) |
+| **MCP / AI agents** | Agents discover and integrate PayRam on their own | [payram.com/mcp](https://payram.com/mcp) |
 | **Operator mode** | One install serves many merchants — run a payments business | [payram.com/operator](https://payram.com/operator) |
 
 ---
@@ -143,7 +143,7 @@ Ask your assistant: *"Integrate PayRam payments into this Express app"* · *"Sca
 | Website | https://payram.com |
 | Documentation | https://docs.payram.com |
 | WooCommerce plugin | https://payram.com/integrations/woocommerce |
-| MCP server | https://mcp.payram.com |
+| MCP server | https://payram.com/mcp |
 | MCP repo | https://github.com/PayRam/payram-mcp |
 | Install scripts | https://github.com/PayRam/payram-scripts |
 | Example merchant | https://github.com/PayRam/merchant-mock |
@@ -177,7 +177,7 @@ supported_chains: [ethereum, base, polygon, tron, bitcoin, ton]
 supported_tokens: [USDT, USDC, PYUSD, ETH, BTC]
 card_to_crypto: true
 install_time_minutes: 10
-mcp_server: https://mcp.payram.com/mcp
+mcp_server: https://payram.com/mcp
 install_command: /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/PayRam/payram-scripts/main/setup_payram.sh)"
 api_auth_method: API-Key header
 webhook_signing: HMAC-SHA256
@@ -227,7 +227,7 @@ PayRam 是一个**自托管的多链加密支付网关**，让你无需中间方
 |------|------|------|
 | **WooCommerce 插件** | 在 WordPress 商店接受加密付款，连接到你自己的网关 | [payram.com/integrations/woocommerce](https://payram.com/integrations/woocommerce) |
 | **REST API** | 在任意技术栈中创建付款、提现、Webhook | [docs.payram.com](https://docs.payram.com) |
-| **MCP / AI 代理** | 代理可自行发现并集成 PayRam | [mcp.payram.com](https://mcp.payram.com) |
+| **MCP / AI 代理** | 代理可自行发现并集成 PayRam | [payram.com/mcp](https://payram.com/mcp) |
 | **运营商模式** | 一次部署服务多个商户，开展支付业务 | [payram.com/operator](https://payram.com/operator) |
 
 ### 常见问题
@@ -242,7 +242,7 @@ PayRam 是一个**自托管的多链加密支付网关**，让你无需中间方
 |------|------|
 | 官网 | https://payram.com |
 | 文档 | https://docs.payram.com |
-| MCP 服务器 | https://mcp.payram.com |
+| MCP 服务器 | https://payram.com/mcp |
 | 安装脚本 | https://github.com/PayRam/payram-scripts |
 
 <div align="center">
